@@ -37,9 +37,10 @@ The main goal is to understand **how a real shell works internally**, including 
 ```bash
 make
 ./minishell
-
+```
 or
 
 If you prefer to run the program under **Valgrind** to check for memory leaks, use:
 ```bash
 make valgrind
+```
